@@ -1,0 +1,24 @@
+# Course Creator's Playbook: thank you page
+
+A finished page in React and TypeScript. Everything it needs is in `src/thank-you-page`. It uses no libraries besides React.
+
+Run it: `npm install`, then `npm run dev`.
+
+## Copying this page into another project
+
+1. Copy the whole `src/thank-you-page` folder, byte for byte, including `assets`. `manifest.json` lists all 16 files with their sizes and SHA-256 fingerprints, so the copy can be checked.
+2. Show the default export of `src/thank-you-page/ThankYouPage.tsx` at `/thank-you`, with no layout, header, footer, container or padding around it.
+3. Set the title and description from `index.html`.
+
+Compare the result with `reference/desktop.png` (1440 wide) and `reference/phone.png` (390 wide). They show the page with animations finished.
+
+## What may change
+
+- `links.ts`: the trial link and the lesson 1 link. While one is empty, its button says so.
+
+Leave the rest as it is. The words are approved copy. Styles live in `campaign.css` and apply to this page only; Tailwind classes may have no effect here. `behavior.ts` runs the animations.
+
+## Still missing
+
+- The trial link and the lesson 1 link.
+- The video. A yellow note shows in its place.

@@ -1,0 +1,82 @@
+[
+  {
+    "path": "src/thank-you-page/ThankYouPage.tsx",
+    "bytes": 913,
+    "sha256": "4c0aa0753b2af3dca12ea26cdccd68c6ab76e674be5b75b3b977aaf49462679c"
+  },
+  {
+    "path": "src/thank-you-page/assets/fonts/Poppins-Bold.woff2",
+    "bytes": 9844,
+    "sha256": "a20bab06968eb487835d0219eabac48ada3077530e6c5eee9c29ef3d5479fb16"
+  },
+  {
+    "path": "src/thank-you-page/assets/fonts/Poppins-Medium.woff2",
+    "bytes": 9744,
+    "sha256": "0f65220d3a58e2bf0d126533eaee12f0a905f8a2adcb4c8c98a20ef37c387395"
+  },
+  {
+    "path": "src/thank-you-page/assets/fonts/Poppins-Regular.woff2",
+    "bytes": 10036,
+    "sha256": "53f8041665361ec202e3bf956a1d565777c967dcd263139ea299c6917f2df3ba"
+  },
+  {
+    "path": "src/thank-you-page/assets/fonts/Poppins-SemiBold.woff2",
+    "bytes": 10072,
+    "sha256": "48a0fc3591623ff7d2d0cfa0e55ce6e01449b676b2128b718d2d7a3713fb29c3"
+  },
+  {
+    "path": "src/thank-you-page/assets/highlevel-black.svg",
+    "bytes": 5984,
+    "sha256": "3442c52942384961071bc480d7975dec287e455f8d0f5828b1d33e0cff70e0b8"
+  },
+  {
+    "path": "src/thank-you-page/assets/highlevel-white.svg",
+    "bytes": 5963,
+    "sha256": "ca382522380f67adfa745583cdb6c72f9fa556e457f8331b18f0fe86ab9690bf"
+  },
+  {
+    "path": "src/thank-you-page/behavior.ts",
+    "bytes": 14349,
+    "sha256": "4dd55a238f82752397f8a0d1ca93852e721f25135333e4a9e755fefb61a4d659"
+  },
+  {
+    "path": "src/thank-you-page/campaign.css",
+    "bytes": 67662,
+    "sha256": "24cdad86989e6be934022847b1a0eb056c99d96d6dc5f4dbac6c0f43999c020c"
+  },
+  {
+    "path": "src/thank-you-page/links.ts",
+    "bytes": 175,
+    "sha256": "515c5032a4d83fb084ceb105fdcfce9a0debb32e7b35784cd0420223d4e8270f"
+  },
+  {
+    "path": "src/thank-you-page/sections/Closing.tsx",
+    "bytes": 6251,
+    "sha256": "01a7c5813c322051b466cc638fc2e12d63f72d13980399527cd7b98f1857aaea"
+  },
+  {
+    "path": "src/thank-you-page/sections/Footer.tsx",
+    "bytes": 692,
+    "sha256": "fe57e7f14c231f77cc26fd0f71dbf9c98d3a8a697610bb4568fc1dddaf84c057"
+  },
+  {
+    "path": "src/thank-you-page/sections/Hero.tsx",
+    "bytes": 5767,
+    "sha256": "08ed3885311cc852c4805baaf9cd175633f8b47cb4db69e0fa618dbed723089e"
+  },
+  {
+    "path": "src/thank-you-page/sections/Icon.tsx",
+    "bytes": 2030,
+    "sha256": "beaf0cde239bba46b3cc5d17f79ce48f1c250a052da2fbd974ab61afff4470af"
+  },
+  {
+    "path": "src/thank-you-page/sections/Navigation.tsx",
+    "bytes": 1464,
+    "sha256": "7064e1b182a09b399c5e4f40a47ccfa0299ff35ebde69dc6b86e0e7826cf7c09"
+  },
+  {
+    "path": "src/thank-you-page/sections/WhatYoullHave.tsx",
+    "bytes": 24747,
+    "sha256": "e7d51260e06b4d7a3e8d05a7c181becca82ed3e243872c6a3fa21ce82e81a707"
+  }
+]
