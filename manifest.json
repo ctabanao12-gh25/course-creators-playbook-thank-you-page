@@ -41,8 +41,8 @@
   },
   {
     "path": "src/thank-you-page/campaign.css",
-    "bytes": 67662,
-    "sha256": "24cdad86989e6be934022847b1a0eb056c99d96d6dc5f4dbac6c0f43999c020c"
+    "bytes": 216,
+    "sha256": "42e91db6ffdf0f5bb7bb7aa458f428a7c08c7539a07e46db55b87da8e7122a0f"
   },
   {
     "path": "src/thank-you-page/links.ts",
@@ -76,7 +76,62 @@
   },
   {
     "path": "src/thank-you-page/sections/WhatYoullHave.tsx",
-    "bytes": 24747,
-    "sha256": "e7d51260e06b4d7a3e8d05a7c181becca82ed3e243872c6a3fa21ce82e81a707"
+    "bytes": 9835,
+    "sha256": "f4fe829a2dbb28ab844b251a01d1cee8a57ae5e1e8c22e4ff87b47244c7b84dd"
+  },
+  {
+    "path": "src/thank-you-page/sections/WhatYoullHavePart1.tsx",
+    "bytes": 5774,
+    "sha256": "c34f95fa3d592abfb4fec3f92d6da7982b105921a6d90364f1362cdbf28cbd21"
+  },
+  {
+    "path": "src/thank-you-page/sections/WhatYoullHavePart2.tsx",
+    "bytes": 4707,
+    "sha256": "52dcccc6ea594affb5c80032161d267f382027289e406c1da6e009dfc6f3fcb6"
+  },
+  {
+    "path": "src/thank-you-page/sections/WhatYoullHavePart3.tsx",
+    "bytes": 3404,
+    "sha256": "ad5186a572c2d89f1c57b529b197ab5745b30c0040016278391b3891edbb9746"
+  },
+  {
+    "path": "src/thank-you-page/styles/01.css",
+    "bytes": 8976,
+    "sha256": "5105120af0f0fad9c193970e043ffe14028976e1be4f0aa33bdbf6f14f438b73"
+  },
+  {
+    "path": "src/thank-you-page/styles/02.css",
+    "bytes": 8912,
+    "sha256": "4b2cab2c429169771574d1683717c482e29f3ee797606f3b0e17a3fd7312423e"
+  },
+  {
+    "path": "src/thank-you-page/styles/03.css",
+    "bytes": 8924,
+    "sha256": "bc2c84f171a85da9079c570881022cd9cbf27a131778a21aae83b4c547bb7a8e"
+  },
+  {
+    "path": "src/thank-you-page/styles/04.css",
+    "bytes": 8954,
+    "sha256": "ba114f99e01181749ab4cfb79d6960f8dab4d1e35b239e99d17ba22ca8994ba2"
+  },
+  {
+    "path": "src/thank-you-page/styles/05.css",
+    "bytes": 8950,
+    "sha256": "26cee8e68a8fd24a95b3947294361355cb7ea45622ccb4b8dfc98b773332376c"
+  },
+  {
+    "path": "src/thank-you-page/styles/06.css",
+    "bytes": 8947,
+    "sha256": "3f63518332a5d181564af78e51c5093bc3b07d854b5c165ebbb77b78a5bbcc38"
+  },
+  {
+    "path": "src/thank-you-page/styles/07.css",
+    "bytes": 8891,
+    "sha256": "f6d8baae22b8d9bbf266b78139d699cd6c45a333a3e2a0556f50f0aa1537537f"
+  },
+  {
+    "path": "src/thank-you-page/styles/08.css",
+    "bytes": 5112,
+    "sha256": "445a51dbd976f13df7e392654a5bc9115e2f2f895ee1cf1fe4cefc7c968c859e"
   }
 ]
