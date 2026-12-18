@@ -10,6 +10,8 @@
 .cc-thanks .is-stopped .bar b { animation-play-state: paused !important; }
 .cc-thanks .is-stopped.is-picked .bar b { animation: none !important; }
 .cc-thanks .is-away, .cc-thanks .is-away * { animation-play-state: paused !important; }
+.cc-thanks .proof { padding-top: var(--s7); text-align: center; font: var(--body-l); }
+.cc-thanks .proof p { max-width: 60ch; margin-inline: auto; }
 .cc-thanks .hero + .bridge { padding-top: clamp(40px, 5vw, 64px); }
 .cc-thanks .p-home .u-badge { color: #04361A; background: linear-gradient(170deg, #4FE87C, var(--ready)); }
 .cc-thanks .p-home { position: relative; z-index: 1; }
@@ -84,4 +86,3 @@
 .cc-thanks .t-course i { position: absolute; right: 22px; bottom: 42px; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; color: var(--color-secondary); background: #fff; box-shadow: 0 14px 24px -10px rgb(3 16 29 / .5); }
 .cc-thanks .t-course i .ic { width: 25px; height: 25px; margin-left: 2px; }
 .cc-thanks .t-mail > b { position: absolute; left: 24px; top: 22px; font: 700 1.5rem/1.15 var(--font); letter-spacing: -.025em; }
-.cc-thanks .t-mail > div { position: absolute; inset: auto 20px 24px; display: flex; gap: 14px; align-items: center; padding: 18px; border-radius: 16px; background: #fff; font: 400 .8125rem/1.45 var(--font); color: var(--color-text-secondary); box-shadow: 0 0 0 1px rgb(7 34 61 / .05), 0 22px 36px -18px rgb(7 60 120 / .45); }

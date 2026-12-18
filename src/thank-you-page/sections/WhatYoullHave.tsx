@@ -17,7 +17,7 @@ export function WhatYoullHave() {
           <WhatYoullHavePart3 />
           <li className="card card-welcomePost" data-card="">
             <h3>A pinned welcome post that tells new members what to do first</h3>
-            <div className="dm dm-welcomePost" role="img" aria-label="A welcome post with three first steps. The sales pitch at the end is selected and deleted, then the post is pinned">
+            <div className="dm dm-welcomePost" role="img" aria-label="A welcome post with three first steps is pinned to the top of the community">
               <div className="w">
                 <span className="dw-pin">
                   <Icon name="pin" />
@@ -52,11 +52,6 @@ export function WhatYoullHave() {
                     <span>Post your first win</span>
                   </li>
                 </ol>
-                <div className="dw-pitch">
-                  <p>
-                    <span>P.S. My paid offer is open.</span>
-                  </p>
-                </div>
                 <footer className="dw-foot">
                   <span>
                     <Icon name="like" />
@@ -130,8 +125,8 @@ export function WhatYoullHave() {
                         </b>
                         <time>30s ago</time>
                       </span>
-                      <strong>You’re in. Open lesson 1.</strong>
-                      <p>Your lesson 1 link is inside.</p>
+                      <strong>You’re in!</strong>
+                      <p>Click Activate to get started.</p>
                     </div>
                   </div>
                   <span className="ph-wait">

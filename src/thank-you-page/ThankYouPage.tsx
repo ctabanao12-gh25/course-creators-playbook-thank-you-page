@@ -4,6 +4,7 @@ import { startPage } from './behavior';
 import { Navigation } from './sections/Navigation';
 import { Hero } from './sections/Hero';
 import { WhatYoullHave } from './sections/WhatYoullHave';
+import { Proof } from './sections/Proof';
 import { Closing } from './sections/Closing';
 import { Footer } from './sections/Footer';
 
@@ -19,6 +20,7 @@ export default function ThankYouPage() {
       <main id="main">
         <Hero />
         <WhatYoullHave />
+        <Proof />
         <Closing />
       </main>
       <Footer />

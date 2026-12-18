@@ -8,11 +8,7 @@ export function Hero() {
     <section className="hero hero-ty" data-hero="" data-dark="">
       <div className="wrap hero-split">
         <div className="hero-copy">
-          <p className="eyebrow" role="status">
-            {"Check your email and phone. Your welcome message and "}
-            <span className="nb">lesson 1</span>
-            {" link are on the way."}
-          </p>
+          <p className="eyebrow" role="status">Check your inbox for 2 emails: your access link and a welcome from your instructor, Haplin. Click “Activate” in the access email first.</p>
           <h1>
             <span className="hl-line">
               {"You’re in. One step before "}
@@ -39,14 +35,7 @@ export function Hero() {
               </svg>
             </a>
             <p className="under">14 days free. Cancel before day 14 and you pay nothing.</p>
-            <p className="secondary">
-              {"Want to watch first? "}
-              <a href={links.lesson1 || '#'} data-missing={links.lesson1 ? undefined : 'lesson 1 link'}>
-                {"Open "}
-                <span className="nb">lesson 1</span>
-                .
-              </a>
-            </p>
+            <p className="secondary">Want to watch first? Activate from your access email.</p>
           </div>
         </div>
         <div className="drop glass" data-card="" role="img" aria-label="The 1-click snapshot installs into a HighLevel account: community, free course, signup page, welcome workflow">

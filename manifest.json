@@ -1,8 +1,8 @@
 [
   {
     "path": "src/thank-you-page/ThankYouPage.tsx",
-    "bytes": 913,
-    "sha256": "4c0aa0753b2af3dca12ea26cdccd68c6ab76e674be5b75b3b977aaf49462679c"
+    "bytes": 973,
+    "sha256": "8c98def142bd9731ed34d54aa3070d18ec6a3d8df42e4fbdebb76bc90332aeb6"
   },
   {
     "path": "src/thank-you-page/assets/fonts/Poppins-Bold.woff2",
@@ -36,8 +36,8 @@
   },
   {
     "path": "src/thank-you-page/behavior.ts",
-    "bytes": 14349,
-    "sha256": "4dd55a238f82752397f8a0d1ca93852e721f25135333e4a9e755fefb61a4d659"
+    "bytes": 14351,
+    "sha256": "848f0334b4ae2dd3ea0b28f7e8ed116e80d47f729ed795410139deb20a8286be"
   },
   {
     "path": "src/thank-you-page/campaign.css",
@@ -46,13 +46,13 @@
   },
   {
     "path": "src/thank-you-page/links.ts",
-    "bytes": 175,
-    "sha256": "515c5032a4d83fb084ceb105fdcfce9a0debb32e7b35784cd0420223d4e8270f"
+    "bytes": 145,
+    "sha256": "e4369f1d5592b97a2c5ab44505b7568a5a5f01042e2b228ff18d2e7be2d1e8e0"
   },
   {
     "path": "src/thank-you-page/sections/Closing.tsx",
-    "bytes": 6251,
-    "sha256": "01a7c5813c322051b466cc638fc2e12d63f72d13980399527cd7b98f1857aaea"
+    "bytes": 6174,
+    "sha256": "e17b58a20e04dabd9a2fa1ef3feaf5b05bd9ab9900b3c820984a333ae2c50e09"
   },
   {
     "path": "src/thank-you-page/sections/Footer.tsx",
@@ -61,8 +61,8 @@
   },
   {
     "path": "src/thank-you-page/sections/Hero.tsx",
-    "bytes": 5767,
-    "sha256": "08ed3885311cc852c4805baaf9cd175633f8b47cb4db69e0fa618dbed723089e"
+    "bytes": 5517,
+    "sha256": "d3bac3d99801b99ea1a8f58011e76d5801c1954383a827d0f57d165d339da27e"
   },
   {
     "path": "src/thank-you-page/sections/Icon.tsx",
@@ -75,9 +75,14 @@
     "sha256": "7064e1b182a09b399c5e4f40a47ccfa0299ff35ebde69dc6b86e0e7826cf7c09"
   },
   {
+    "path": "src/thank-you-page/sections/Proof.tsx",
+    "bytes": 230,
+    "sha256": "96686476a2fa3bad1563d76256535fe82558d17a6a14cefbb885f36545db8835"
+  },
+  {
     "path": "src/thank-you-page/sections/WhatYoullHave.tsx",
-    "bytes": 9835,
-    "sha256": "f4fe829a2dbb28ab844b251a01d1cee8a57ae5e1e8c22e4ff87b47244c7b84dd"
+    "bytes": 9610,
+    "sha256": "c2be12d0e2f1b360bdcd9542f24f564bff7c1b35bd255a9c77e50ff831200a42"
   },
   {
     "path": "src/thank-you-page/sections/WhatYoullHavePart1.tsx",
@@ -111,27 +116,27 @@
   },
   {
     "path": "src/thank-you-page/styles/04.css",
-    "bytes": 8954,
-    "sha256": "ba114f99e01181749ab4cfb79d6960f8dab4d1e35b239e99d17ba22ca8994ba2"
+    "bytes": 8776,
+    "sha256": "2904b1732ecca72836ac5f0dce788c51f6367dd589382604a027d1016f618f55"
   },
   {
     "path": "src/thank-you-page/styles/05.css",
-    "bytes": 8950,
-    "sha256": "26cee8e68a8fd24a95b3947294361355cb7ea45622ccb4b8dfc98b773332376c"
+    "bytes": 9001,
+    "sha256": "07027da4d6848d73871a235b9c048d779999266edc839192ab082782646d01cc"
   },
   {
     "path": "src/thank-you-page/styles/06.css",
-    "bytes": 8947,
-    "sha256": "3f63518332a5d181564af78e51c5093bc3b07d854b5c165ebbb77b78a5bbcc38"
+    "bytes": 8965,
+    "sha256": "14c26ddaed1a4b9357090b44904352143510b2308df8b470b68026d314c9336a"
   },
   {
     "path": "src/thank-you-page/styles/07.css",
-    "bytes": 8891,
-    "sha256": "f6d8baae22b8d9bbf266b78139d699cd6c45a333a3e2a0556f50f0aa1537537f"
+    "bytes": 8899,
+    "sha256": "f8d91bb8ca2d2d4f04c68b863eed59ea01f9f221c3f872c36443ffa5630deeac"
   },
   {
     "path": "src/thank-you-page/styles/08.css",
-    "bytes": 5112,
-    "sha256": "445a51dbd976f13df7e392654a5bc9115e2f2f895ee1cf1fe4cefc7c968c859e"
+    "bytes": 4564,
+    "sha256": "1edaaca8c766e140c3b2c92447cc900eead60c1a113bda65d742af10eda40d8e"
   }
 ]

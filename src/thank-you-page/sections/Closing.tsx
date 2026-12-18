@@ -8,9 +8,7 @@ export function Closing() {
       <div className="wrap end">
         <div className="end-copy glass">
           <h2>
-            <span className="hl-line">If you sell what you know, you’re a founder.</span>
-            {" "}
-            <span className="hl-line">Give it a home.</span>
+            <span className="hl-line">If you sell what you know, you can become a HighLevel Founder.</span>
           </h2>
           <a className="btn" href={links.trial || '#'} data-missing={links.trial ? undefined : 'trial link'}>
             <span>Start my free trial</span>
@@ -112,8 +110,8 @@ export function Closing() {
             <div>
               <Icon name="mail" />
               <span>
-                <b>You’re in. Open lesson 1.</b>
-                <small>Your lesson 1 link is inside.</small>
+                <b>You’re in!</b>
+                <small>Click Activate to get started.</small>
               </span>
             </div>
           </div>
