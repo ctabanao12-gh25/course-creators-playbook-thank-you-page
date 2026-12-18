@@ -1,21 +1,32 @@
 import type React from 'react';
+import { Icon } from './Icon';
 import { links } from '../links';
 import logoWhite from '../assets/highlevel-white.svg';
-import { Icon } from './Icon';
 
 export function Hero() {
   return (
     <section className="hero hero-ty" data-hero="" data-dark="">
+      <div className="wrap">
+        <div className="inbox-note" role="status">
+          <span className="inbox-ic" aria-hidden="true">
+            <Icon name="mail" />
+            <b>2</b>
+          </span>
+          <p className="inbox-msg">
+            <strong>Check your inbox for 2 emails:</strong>
+            {" your access link and a welcome from your instructor, Haplin."}
+          </p>
+          <p className="inbox-step">Click “Activate” in the access email first.</p>
+        </div>
+      </div>
       <div className="wrap hero-split">
         <div className="hero-copy">
-          <p className="eyebrow" role="status">Check your inbox for 2 emails: your access link and a welcome from your instructor, Haplin. Click “Activate” in the access email first.</p>
+          <p className="eyebrow">
+            {"You’re in. One step before "}
+            <span className="nb">lesson 1</span>
+            :
+          </p>
           <h1>
-            <span className="hl-line">
-              {"You’re in. One step before "}
-              <span className="nb">lesson 1</span>
-              :
-            </span>
-            {" "}
             <span className="hl-line">Give your snapshot somewhere to land.</span>
           </h1>
           <p className="sub">
